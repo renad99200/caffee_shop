@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "641052230247",
+    "project_id": "shopfee-a8625",
+    "storage_bucket": "shopfee-a8625.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:641052230247:android:25e177865917fb579d0ac2",
+        "android_client_info": {
+          "package_name": "com.example.shopfee"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEwf02gioUdGDkRNXNcU4OuFOs1xLvjeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
